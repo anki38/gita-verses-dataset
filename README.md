@@ -32,6 +32,8 @@ configs:
 
 # Bhagavad Gita: all 700 verses as open data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25177259.svg)](https://doi.org/10.5281/zenodo.25177259)
+
 Every verse of the Bhagavad Gita in Sanskrit (Devanagari), IAST transliteration, Annie Besant's 1922 English
 translation, a plain-English meaning, a Hindi meaning, a one-line summary in both languages and a word-by-word
 gloss (9,008 words). Clean JSON, JSON Lines and CSV, ready for apps, search, study tools and language work.
@@ -140,6 +142,6 @@ and a reading mode. If you build something with this data, please link to the ve
 - Meanings, summaries, word glosses and chapter summaries: **CC BY 4.0**. Credit: *"Bhagavad Gita verse data from
   readgita.com"*, with a link to https://readgita.com or to the verse's page.
 
-Details in [LICENSE.md](LICENSE.md). To cite it, see [CITATION.cff](CITATION.cff).
+Details in [LICENSE.md](LICENSE.md). To cite it, use the DOI [10.5281/zenodo.25177259](https://doi.org/10.5281/zenodo.25177259) or [CITATION.cff](CITATION.cff).
 
 Version 1.0.0, 2026-12-13. Corrections are welcome as issues.
