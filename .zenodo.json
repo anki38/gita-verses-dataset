@@ -1,7 +1,7 @@
 {
  "title": "Bhagavad Gita: all 700 verses as open data (Sanskrit, IAST, Besant 1922, plain English, Hindi)",
  "upload_type": "dataset",
- "description": "Every verse of the Bhagavad Gita in Sanskrit (Devanagari), IAST transliteration, Annie Besant's 1922 English translation, a plain-English meaning, a Hindi meaning, one-line summaries and a word-by-word gloss, as JSON, JSON Lines and CSV. The text behind <a href=\"https://readgita.com\">readgita.com</a>, where each verse has its own page.",
+ "description": "Every verse of the Bhagavad Gita in Sanskrit (Devanagari), IAST transliteration, Annie Besant's 1922 English translation, a plain-English meaning, a modern Hindi meaning checked verse by verse against the Sanskrit, one-line summaries and a word-by-word gloss, as JSON, JSON Lines and CSV. The text behind <a href=\"https://readgita.com\">readgita.com</a>, where each verse has its own page.",
  "creators": [
   {
    "name": "Read Gita (readgita.com)"
@@ -22,5 +22,5 @@
    "resource_type": "other"
   }
  ],
- "version": "1.0.0"
+ "version": "1.1.0"
 }

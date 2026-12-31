@@ -614,7 +614,7 @@ id,position,sanskrit,iast,english,hindi
 2.5,9,इह,iha,here,यहाँ
 2.5,10,लोके,loke,in this world,इस संसार में
 2.5,11,हत्वा,hatvā,having killed,मारकर
-2.5,12,अर्थकामान्,artha-kāmān,"well-wishers, wishing us well","शुभचिंतकों को, भला चाहने वालों को"
+2.5,12,अर्थकामान्,artha-kāmān,wealth and desires (Besant: our well-wishers),धन और कामनाओं के
 2.5,13,तु,tu,but,पर
 2.5,14,गुरून्,gurūn,"teachers, elders",गुरुओं को
 2.5,15,इह,iha,here,यहीं
@@ -785,7 +785,7 @@ id,position,sanskrit,iast,english,hindi
 2.16,9,उभयोः,ubhayoḥ,of both,दोनों का
 2.16,10,अपि,api,also,भी
 2.16,11,दृष्टः,dṛṣṭaḥ,has been seen,देखा गया है
-2.16,12,अन्तः,antaḥ,"the end, the final truth","अंत, अंतिम सत्य"
+2.16,12,अन्तः,antaḥ,"the final truth, the conclusion","अंतिम सत्य, निष्कर्ष"
 2.16,13,तु,tu,indeed,ही
 2.16,14,अनयोः,anayoḥ,of these two,इन दोनों का
 2.16,15,तत्त्वदर्शिभिः,tattva-darśibhiḥ,by those who see the truth of things,तत्त्व को देखने वालों द्वारा
@@ -1354,7 +1354,7 @@ id,position,sanskrit,iast,english,hindi
 2.60,5,पुरुषस्य,puruṣasya,of a person,पुरुष के
 2.60,6,विपश्चितः,vipaścitaḥ,"wise, discerning","बुद्धिमान, विवेकी"
 2.60,7,इन्द्रियाणि,indriyāṇi,the senses,इंद्रियाँ
-2.60,8,प्रमाथीनि,pramāthīni,"turbulent, churning, stirring up","मथने वाली, चंचल"
+2.60,8,प्रमाथीनि,pramāthīni,"turbulent, churning, stirring up",मथ डालने वाली
 2.60,9,हरन्ति,haranti,"carry off, snatch away",हर ले जाती हैं
 2.60,10,प्रसभम्,prasabham,by force,ज़बरदस्ती
 2.60,11,मनः,manaḥ,the mind,मन को
@@ -1804,7 +1804,7 @@ id,position,sanskrit,iast,english,hindi
 3.23,5,वर्तेयम्,varteyam,"were to go on, were to engage (in action)",लगा रहूँ
 3.23,6,जातु,jātu,"ever, at any time",कभी
 3.23,7,कर्मणि,karmaṇi,in action,कर्म में
-3.23,8,अतन्द्रितः,atandritaḥ,"unwearied, without slacking","बिना थके, सावधान होकर"
+3.23,8,अतन्द्रितः,atandritaḥ,"unwearied, without slacking","बिना थके, आलस छोड़कर"
 3.23,9,मम,mama,my,मेरे
 3.23,10,वर्त्म,vartma,"path, way",रास्ते पर
 3.23,11,अनुवर्तन्ते,anuvartante,follow,चलते हैं
@@ -2185,7 +2185,7 @@ id,position,sanskrit,iast,english,hindi
 4.11,1,ये,ye,those who,जो
 4.11,2,यथा,yathā,"in whatever way, as",जिस तरह
 4.11,3,माम्,mām,me,मुझे
-4.11,4,प्रपद्यन्ते,prapadyante,"approach, turn to","भजते हैं, मेरे पास आते हैं"
+4.11,4,प्रपद्यन्ते,prapadyante,"approach, turn to","शरण में आते हैं, पास आते हैं"
 4.11,5,तान्,tān,them,उन्हें
 4.11,6,तथा,tathā,in that way,उसी तरह
 4.11,7,एव,eva,"just, so",ही
@@ -2542,7 +2542,7 @@ id,position,sanskrit,iast,english,hindi
 4.40,15,संशयात्मनः,saṃśaya-ātmanaḥ,for the one whose self is doubt,संशय करने वाले के लिए
 4.41,1,योगसंन्यस्तकर्माणम्,yoga-saṃnyasta-karmāṇam,one who has renounced actions through yoga,योग से कर्म त्याग चुका
 4.41,2,ज्ञानसञ्छिन्नसंशयम्,jñāna-sañchinna-saṃśayam,whose doubts are cut through by knowledge,ज्ञान से संशय काट चुका
-4.41,3,आत्मवन्तम्,ātmavantam,"self-possessed, in command of the Self","आत्मवान, आत्मा में स्थित"
+4.41,3,आत्मवन्तम्,ātmavantam,"self-possessed, in command of the Self","आत्मवान, अपने आप पर अधिकार रखने वाला"
 4.41,4,न,na,not,नहीं
 4.41,5,कर्माणि,karmāṇi,actions,कर्म
 4.41,6,निबध्नन्ति,nibadhnanti,bind,बाँधते
@@ -3016,7 +3016,7 @@ id,position,sanskrit,iast,english,hindi
 6.9,3,अरि,ari,an enemy,शत्रु
 6.9,4,उदासीन,udāsīna,"the uninvolved, who takes no side","उदासीन, किसी तरफ़ नहीं"
 6.9,5,मध्यस्थ,madhyastha,"the go-between, a neutral who mediates","मध्यस्थ, बीच-बचाव करने वाला"
-6.9,6,द्वेष्य,dveṣya,"the hateful, one who is disliked or hostile","द्वेष के योग्य, विरोधी"
+6.9,6,द्वेष्य,dveṣya,one who is disliked,"जिससे द्वेष हो, अप्रिय"
 6.9,7,बन्धुषु,bandhuṣu,and toward relatives (toward all of these),और रिश्तेदारों में
 6.9,8,साधुषु,sādhuṣu,toward the good,सज्जनों में
 6.9,9,अपि,api,also,भी
@@ -3721,7 +3721,7 @@ id,position,sanskrit,iast,english,hindi
 7.17,12,च,ca,and,और
 7.17,13,मम,mama,to me,मुझे
 7.17,14,प्रियः,priyaḥ,dear,प्रिय
-7.18,1,उदाराः,udārāḥ,"noble, generous, large-hearted","उदार, बड़े दिल वाले"
+7.18,1,उदाराः,udārāḥ,"noble, generous, large-hearted","श्रेष्ठ, महान"
 7.18,2,सर्वे,sarve,all,सब
 7.18,3,एव,eva,indeed,ही
 7.18,4,एते,ete,these,ये
@@ -3797,7 +3797,7 @@ id,position,sanskrit,iast,english,hindi
 7.22,14,विहितान्,vihitān,"granted, arranged","दी गई, रची गई"
 7.22,15,हि,hi,indeed,क्योंकि
 7.22,16,तान्,tān,those,उन्हें
-7.23,1,अन्तवत्,antavat,"having an end, limited","अंत वाला, सीमित"
+7.23,1,अन्तवत्,antavat,"having an end, not lasting","अंत वाला, नाशवान"
 7.23,2,तु,tu,but,पर
 7.23,3,फलम्,phalam,"fruit, result",फल
 7.23,4,तेषाम्,teṣām,their,उनका
@@ -4681,7 +4681,7 @@ id,position,sanskrit,iast,english,hindi
 9.32,5,ये,ye,who,जो
 9.32,6,अपि,api,even,भी
 9.32,7,स्युः,syuḥ,may be,हों
-9.32,8,पापयोनयः,pāpa-yonayaḥ,"of sinful birth, born in a low station",नीच माने गए जन्म वाले
+9.32,8,पापयोनयः,pāpa-yonayaḥ,"of sinful birth, born in a low station",पाप योनि वाले
 9.32,9,स्त्रियः,striyaḥ,women,स्त्रियाँ
 9.32,10,वैश्याः,vaiśyāḥ,vaiśyas: traders and farmers,वैश्य: व्यापारी और किसान
 9.32,11,तथा,tathā,and also,और
@@ -4708,7 +4708,7 @@ id,position,sanskrit,iast,english,hindi
 9.34,1,मन्मनाः,man-manāḥ,with your mind on me,मन मुझमें लगाए
 9.34,2,भव,bhava,be,हो जाओ
 9.34,3,मद्भक्तः,mad-bhaktaḥ,devoted to me,मेरा भक्त
-9.34,4,मद्याजी,mad-yājī,"offering to me, worshipping me",मुझे अर्पण करने वाला
+9.34,4,मद्याजी,mad-yājī,"offering to me, worshipping me",मेरी पूजा करने वाला
 9.34,5,माम्,mām,to me,मुझे
 9.34,6,नमस्कुरु,namaskuru,bow,प्रणाम करो
 9.34,7,माम्,mām,to me,मुझे
@@ -4938,7 +4938,7 @@ id,position,sanskrit,iast,english,hindi
 10.17,8,केषु,keṣu,in what,किन
 10.17,9,केषु,keṣu,in what,किन
 10.17,10,च,ca,and,और
-10.17,11,भावेषु,bhāveṣu,"things, forms, states","भावों में, रूपों में"
+10.17,11,भावेषु,bhāveṣu,"things, forms, states",रूपों में
 10.17,12,चिन्त्यः,cintyaḥ,to be thought of,चिंतन करने योग्य
 10.17,13,असि,asi,are,हैं
 10.17,14,भगवन्,bhagavan,O blessed one (Krishna),हे भगवन् (कृष्ण)
@@ -5445,7 +5445,7 @@ id,position,sanskrit,iast,english,hindi
 11.15,7,तथा,tathā,also,और
 11.15,8,भूतविशेषसङ्घान्,bhūta-viśeṣa-saṅghān,crowds of every kind of being,हर तरह के प्राणियों के समूह
 11.15,9,ब्रह्माणम्,brahmāṇam,"Brahmā, the creator","ब्रह्मा, रचयिता"
-11.15,10,ईशम्,īśam,"the lord (or Īśa, Shiva: see below)",स्वामी
+11.15,10,ईशम्,īśam,the lord (Brahmā),स्वामी
 11.15,11,कमलासनस्थम्,kamala-āsana-stham,seated on a lotus,कमल के आसन पर बैठे
 11.15,12,ऋषीन्,ṛṣīn,the sages,ऋषियों को
 11.15,13,च,ca,and,और
@@ -6179,7 +6179,7 @@ id,position,sanskrit,iast,english,hindi
 12.4,8,एव,eva,"indeed, also","ही, भी"
 12.4,9,सर्व-भूत-हिते,sarva-bhūta-hite,in the good of all beings,सब प्राणियों के हित में
 12.4,10,रताः,ratāḥ,"delighting, devoted","लगे हुए, प्रसन्न"
-12.5,1,क्लेशः,kleśaḥ,"trouble, strain, struggle","कष्ट, परिश्रम"
+12.5,1,क्लेशः,kleśaḥ,"trouble, strain, struggle","कष्ट, कठिनाई"
 12.5,2,अधिकतरः,adhikataraḥ,greater,अधिक
 12.5,3,तेषाम्,teṣām,for them,उनके लिए
 12.5,4,अव्यक्त-आसक्त-चेतसाम्,avyakta-āsakta-cetasām,whose minds are fixed on the unmanifest,जिनका मन अव्यक्त में लगा है
@@ -6314,7 +6314,7 @@ id,position,sanskrit,iast,english,hindi
 12.15,14,च,ca,too,भी
 12.15,15,मे,me,to me,मुझे
 12.15,16,प्रियः,priyaḥ,dear,प्रिय
-12.16,1,अनपेक्षः,anapekṣaḥ,"expecting nothing, not dependent",कोई अपेक्षा न रखने वाला
+12.16,1,अनपेक्षः,anapekṣaḥ,"wanting nothing, expecting nothing",कोई अपेक्षा न रखने वाला
 12.16,2,शुचिः,śuciḥ,"clean, pure (inside and out)","शुद्ध, भीतर-बाहर"
 12.16,3,दक्षः,dakṣaḥ,"skillful, capable, quick","कुशल, फुर्तीला"
 12.16,4,उदासीनः,udāsīnaḥ,"impartial, unconcerned (literally: sitting above)","निष्पक्ष, ऊपर बैठा हुआ"
@@ -6864,7 +6864,7 @@ id,position,sanskrit,iast,english,hindi
 14.7,1,रजः,rajaḥ,"rajas, restless energy","रज, बेचैन ऊर्जा"
 14.7,2,रागात्मकम्,rāgātmakam,"whose nature is passion, wanting","जिसका स्वभाव राग, चाहना है"
 14.7,3,विद्धि,viddhi,"know, understand",जानो
-14.7,4,तृष्णासङ्गसमुद्भवम्,tṛṣṇā-saṅga-samudbhavam,the source of thirst and attachment (or: arising from them),तृष्णा और आसक्ति का स्रोत
+14.7,4,तृष्णासङ्गसमुद्भवम्,tṛṣṇā-saṅga-samudbhavam,the source of thirst and attachment,तृष्णा और आसक्ति का स्रोत
 14.7,5,तत्,tat,it,वह
 14.7,6,निबध्नाति,nibadhnāti,binds,बाँधता है
 14.7,7,कौन्तेय,kaunteya,O son of Kuntī (Arjuna),हे कौन्तेय (अर्जुन)
@@ -6999,7 +6999,7 @@ id,position,sanskrit,iast,english,hindi
 14.18,4,मध्ये,madhye,in the middle,बीच में
 14.18,5,तिष्ठन्ति,tiṣṭhanti,"stay, remain",रहते हैं
 14.18,6,राजसाः,rājasāḥ,those of rajas,राजसी लोग
-14.18,7,जघन्यगुणवृत्तिस्थाः,jaghanya-guṇa-vṛtti-sthāḥ,those who live in the ways of the lowest quality,सबसे नीचे गुण की वृत्ति में रहने वाले
+14.18,7,जघन्यगुणवृत्तिस्थाः,jaghanya-guṇa-vṛtti-sthāḥ,those who live in the ways of the lowest quality,सबसे निचले गुण की वृत्ति में रहने वाले
 14.18,8,अधः,adhaḥ,downward,नीचे
 14.18,9,गच्छन्ति,gacchanti,go,जाते हैं
 14.18,10,तामसाः,tāmasāḥ,those of tamas,तामसी लोग
@@ -7774,7 +7774,7 @@ id,position,sanskrit,iast,english,hindi
 17.7,13,भेदम्,bhedam,"distinction, difference","भेद, अंतर"
 17.7,14,इमम्,imam,this,यह
 17.7,15,शृणु,śṛṇu,hear,सुनो
-17.8,1,आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः,āyuḥ-sattva-bala-ārogya-sukha-prīti-vivardhanāḥ,"that increase life, vitality, strength, health, happiness and cheerfulness","आयु, शक्ति, बल, स्वास्थ्य, सुख और प्रसन्नता बढ़ाने वाले"
+17.8,1,आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः,āyuḥ-sattva-bala-ārogya-sukha-prīti-vivardhanāḥ,"that increase life, vitality, strength, health, happiness and cheerfulness","आयु, सत्त्व (भीतर की शक्ति), बल, स्वास्थ्य, सुख और प्रसन्नता बढ़ाने वाले"
 17.8,2,रस्याः,rasyāḥ,"tasty, full of flavor","रसीले, स्वादिष्ट"
 17.8,3,स्निग्धाः,snigdhāḥ,"smooth, rich, gently oily (Besant: bland)",चिकने
 17.8,4,स्थिराः,sthirāḥ,"substantial, lasting, sustaining","पौष्टिक, टिकने वाले"
@@ -7832,7 +7832,7 @@ id,position,sanskrit,iast,english,hindi
 17.13,6,यज्ञम्,yajñam,"sacrifice, offering",यज्ञ
 17.13,7,तामसम्,tāmasam,"tamasic, of darkness",तामसिक
 17.13,8,परिचक्षते,paricakṣate,"they call, it is called",कहलाता है
-17.14,1,देवद्विजगुरुप्राज्ञपूजनम्,deva-dvija-guru-prājña-pūjanam,"honoring the gods, the twice-born, teachers and the wise","देवता, द्विज, गुरु और ज्ञानी का आदर"
+17.14,1,देवद्विजगुरुप्राज्ञपूजनम्,deva-dvija-guru-prājña-pūjanam,"honoring the gods, the twice-born, teachers and the wise","देवता, द्विज, गुरु और ज्ञानी का पूजन"
 17.14,2,शौचम्,śaucam,"cleanliness, purity","स्वच्छता, पवित्रता"
 17.14,3,आर्जवम्,ārjavam,"straightforwardness, honesty","सरलता, सच्चाई"
 17.14,4,ब्रह्मचर्यम्,brahmacaryam,"continence, self-restraint in sex","ब्रह्मचर्य, संयम"
@@ -8080,7 +8080,7 @@ id,position,sanskrit,iast,english,hindi
 18.5,11,च,ca,and,और
 18.5,12,एव,eva,"indeed, also","ही, भी"
 18.5,13,पावनानि,pāvanāni,"purifiers, things that make clean",पवित्र करने वाले
-18.5,14,मनीषिणाम्,manīṣiṇām,"of the wise, even for the thoughtful",ज्ञानियों के भी
+18.5,14,मनीषिणाम्,manīṣiṇām,"of the wise, the thoughtful",ज्ञानियों के
 18.6,1,एतानि,etāni,these,ये
 18.6,2,अपि,api,even,भी
 18.6,3,तु,tu,but,पर
@@ -8329,7 +8329,7 @@ id,position,sanskrit,iast,english,hindi
 18.24,6,वा,vā,or,या
 18.24,7,पुनः,punaḥ,again,फिर
 18.24,8,क्रियते,kriyate,is done,किया जाता है
-18.24,9,बहुलायासम्,bahulāyāsam,with great strain,बहुत खिंचाव के साथ
+18.24,9,बहुलायासम्,bahulāyāsam,with great strain,बहुत परिश्रम के साथ
 18.24,10,तत्,tat,that,वह
 18.24,11,राजसम्,rājasam,rajasic: restless,राजसिक
 18.24,12,उदाहृतम्,udāhṛtam,is called,कहलाता है
@@ -8820,7 +8820,7 @@ id,position,sanskrit,iast,english,hindi
 18.65,1,मन्मनाः,man-manāḥ,with your mind on me,मुझमें मन लगाने वाले
 18.65,2,भव,bhava,be,बनो
 18.65,3,मद्भक्तः,mad-bhaktaḥ,devoted to me,मेरे भक्त
-18.65,4,मद्याजी,mad-yājī,making offerings to me,मुझे अर्पण करने वाले
+18.65,4,मद्याजी,mad-yājī,making offerings to me,मेरी पूजा करने वाले
 18.65,5,माम्,mām,to me,मुझे
 18.65,6,नमस्कुरु,namas-kuru,bow,प्रणाम करो
 18.65,7,माम्,mām,to me,मुझे

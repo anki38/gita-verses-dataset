@@ -4544,7 +4544,7 @@
   ],
   "translation_besant_1922": "Whence hath this dejection befallen thee in this perilous strait, ignoble, heaven-closing, infamous, O Arjuna?",
   "meaning_english": "Krishna asks Arjuna where this weakness has come from, at such a dangerous moment. It is not how a noble person behaves, he says; it does not lead to heaven, and it brings dishonor.",
-  "meaning_hindi": "श्रीभगवान ने कहा: हे अर्जुन! इस संकट के समय तुम्हें यह कमज़ोरी कहाँ से आ गई? यह श्रेष्ठ पुरुषों का आचरण नहीं है; यह न स्वर्ग देती है, न यश।",
+  "meaning_hindi": "श्रीभगवान ने कहा: हे अर्जुन! इस संकट के समय तुम्हें यह कमज़ोरी कहाँ से आ गई? यह श्रेष्ठ पुरुषों का आचरण नहीं है; यह स्वर्ग नहीं देती और अपयश लाती है।",
   "summary_english": "Krishna asks why Arjuna has lost heart at this moment.",
   "summary_hindi": "श्रीकृष्ण पूछते हैं कि इस घड़ी में अर्जुन की हिम्मत कहाँ चली गई।",
   "words": [
@@ -4627,7 +4627,7 @@
   ],
   "translation_besant_1922": "Yield not to impotence, O Partha! it doth not befit thee. Shake off this paltry faint-heartedness! Stand up, Parantapa!",
   "meaning_english": "Krishna tells Arjuna not to give in to this loss of nerve: it does not suit him. He should cast off this small weakness of heart and stand up, as the warrior he is.",
-  "meaning_hindi": "हे पार्थ! कायर मत बनो; यह तुम्हें शोभा नहीं देता। हे परंतप! मन की इस छोटी-सी दुर्बलता को छोड़कर खड़े हो जाओ।",
+  "meaning_hindi": "हे पार्थ! कायर मत बनो; यह तुम्हें शोभा नहीं देता। हे परंतप! मन की इस तुच्छ दुर्बलता को छोड़कर खड़े हो जाओ।",
   "summary_english": "Don't give in to this weakness. Stand up.",
   "summary_hindi": "इस कमज़ोरी के आगे मत झुको। उठो।",
   "words": [
@@ -4822,8 +4822,8 @@
    "hatvā’rthakāmāṃstu gurūnihaiva bhuñjīya bhogānrudhirapradigdhān"
   ],
   "translation_besant_1922": "Better in this world to eat even the beggar's crust than to slay these most noble Gurus. Slaying these Gurus, our well-wishers, I should taste of blood-besprinkled feasts.",
-  "meaning_english": "Arjuna says it would be better to live on begged food in this world than to kill his noble teachers. If he killed them, every pleasure he enjoyed afterwards would be stained with their blood.",
-  "meaning_hindi": "महान गुरुओं को मारने से अच्छा है कि मैं इस संसार में भीख माँगकर जी लूँ। उन्हें मारकर मैं जो भी सुख भोगूँगा, वह उनके खून से सना होगा।",
+  "meaning_english": "Arjuna says it would be better to live on begged food in this world than to kill his noble teachers. If he killed them, every pleasure of wealth and desire he enjoyed afterwards would be stained with their blood.",
+  "meaning_hindi": "महान गुरुओं को मारने से अच्छा है कि मैं इस संसार में भीख माँगकर जी लूँ। उन्हें मारकर मैं यहाँ धन और कामनाओं के जो भी सुख भोगूँगा, वे उनके खून से सने होंगे।",
   "summary_english": "Arjuna: better to beg than to win by killing my teachers.",
   "summary_hindi": "अर्जुन: गुरुओं को मारकर जीतने से भीख माँगना अच्छा।",
   "words": [
@@ -4896,8 +4896,8 @@
    {
     "sanskrit": "अर्थकामान्",
     "iast": "artha-kāmān",
-    "english": "well-wishers, wishing us well",
-    "hindi": "शुभचिंतकों को, भला चाहने वालों को"
+    "english": "wealth and desires (Besant: our well-wishers)",
+    "hindi": "धन और कामनाओं के"
    },
    {
     "sanskrit": "तु",
@@ -6102,8 +6102,8 @@
    "ubhayorapi dṛṣṭo’ntastvanayostattvadarśibhiḥ"
   ],
   "translation_besant_1922": "The unreal hath no being; the real never ceaseth to be; the truth about both hath been perceived by the seers of the essence of things.",
-  "meaning_english": "Krishna says that what is unreal has no being, and what is real never ceases to be. Those who see the truth of things have seen where both of these end up.",
-  "meaning_hindi": "जो असत् है उसका अस्तित्व नहीं, और जो सत् है उसका कभी अभाव नहीं। तत्त्व को जानने वालों ने इन दोनों का अंत देख लिया है।",
+  "meaning_english": "Krishna says that what is unreal has no being, and what is real never ceases to be. Those who see the truth of things have seen the truth about both.",
+  "meaning_hindi": "जो असत् है उसका अस्तित्व नहीं, और जो सत् है उसका कभी अभाव नहीं। तत्त्व को जानने वालों ने इन दोनों का सच देख लिया है।",
   "summary_english": "The unreal never is; the real never stops being.",
   "summary_hindi": "असत् कभी होता नहीं; सत् कभी मिटता नहीं।",
   "words": [
@@ -6176,8 +6176,8 @@
    {
     "sanskrit": "अन्तः",
     "iast": "antaḥ",
-    "english": "the end, the final truth",
-    "hindi": "अंत, अंतिम सत्य"
+    "english": "the final truth, the conclusion",
+    "hindi": "अंतिम सत्य, निष्कर्ष"
    },
    {
     "sanskrit": "तु",
@@ -6698,7 +6698,7 @@
   ],
   "translation_besant_1922": "Who knoweth him indestructible, perpetual, unborn, undiminishing, how can that man slay, O Pârtha, or cause to be slain?",
   "meaning_english": "Krishna asks: if a person knows this self to be indestructible, eternal, unborn and unchanging, how can that person kill anyone, or cause anyone to be killed?",
-  "meaning_hindi": "हे पार्थ! जो इस आत्मा को अविनाशी, नित्य, अजन्मा और अव्यय जानता है, वह किसे मारता है और किसे मरवाता है?",
+  "meaning_hindi": "हे पार्थ! जो इस आत्मा को अविनाशी, नित्य, अजन्मा और अव्यय जानता है, वह कैसे किसी को मार सकता है या मरवा सकता है?",
   "summary_english": "Whoever knows the self is undying: how can they kill?",
   "summary_hindi": "जो आत्मा को अमर जानता है, वह किसे कैसे मारे?",
   "words": [
@@ -9639,9 +9639,9 @@
   ],
   "translation_besant_1922": "United to the Pure Reason one abandoneth here both good and evil deeds; therefore cleave thou to yoga; yoga is skill in action.",
   "meaning_english": "A person joined to clear understanding leaves behind, here in this life, both good deeds and bad deeds, along with their hold on them. So give yourself to yoga. Yoga is skill in action.",
-  "meaning_hindi": "समबुद्धि से जुड़ा मनुष्य इसी जीवन में अच्छे और बुरे दोनों कर्मों के बंधन से छूट जाता है। इसलिए योग में लग जाओ। कर्मों में कुशलता ही योग है।",
+  "meaning_hindi": "समबुद्धि से जुड़ा मनुष्य इसी जीवन में अच्छे और बुरे दोनों कर्मों के बंधन से छूट जाता है। इसलिए योग में लग जाओ। योग ही कर्मों में कुशलता है।",
   "summary_english": "Yoga is skill in action.",
-  "summary_hindi": "कर्मों में कुशलता ही योग है।",
+  "summary_hindi": "योग ही कर्मों में कुशलता है।",
   "words": [
    {
     "sanskrit": "बुद्धियुक्तः",
@@ -9900,7 +9900,7 @@
   ],
   "translation_besant_1922": "When thy mind, bewildered by the Scriptures, shall stand immovable, fixed in contemplation, then shalt thou attain unto yoga.",
   "meaning_english": "Your understanding is now pulled about by the scriptures and all you have heard. When it stands firm and unmoving, steady in deep concentration, then you will reach yoga.",
-  "meaning_hindi": "अनेक बातें सुनकर अभी तुम्हारी बुद्धि भटक रही है। जब वह समाधि में अचल और स्थिर हो जाएगी, तब तुम योग पा लोगे।",
+  "meaning_hindi": "वेदों की अनेक बातें सुनकर अभी तुम्हारी बुद्धि भटक रही है। जब वह समाधि में अचल और स्थिर हो जाएगी, तब तुम योग पा लोगे।",
   "summary_english": "When the scattered mind stands still, you have reached yoga.",
   "summary_hindi": "जब बिखरी बुद्धि स्थिर हो जाए, तब योग मिल जाता है।",
   "words": [
@@ -10553,7 +10553,7 @@
   ],
   "translation_besant_1922": "O son of Kuntî, the excited senses of even a wise man, though he be striving, impetuously carry away his mind.",
   "meaning_english": "Arjuna, the restless senses can forcibly carry away the mind even of a wise person who is making the effort.",
-  "meaning_hindi": "हे कौन्तेय! प्रयत्न करने वाले बुद्धिमान मनुष्य के मन को भी चंचल इंद्रियाँ ज़बरदस्ती खींच ले जाती हैं।",
+  "meaning_hindi": "हे कौन्तेय! प्रयत्न करने वाले बुद्धिमान मनुष्य के मन को भी मथ डालने वाली इंद्रियाँ ज़बरदस्ती खींच ले जाती हैं।",
   "summary_english": "The senses can drag off even a wise mind that's trying.",
   "summary_hindi": "इंद्रियाँ कोशिश करते समझदार मन को भी खींच ले जाती हैं।",
   "words": [
@@ -10603,7 +10603,7 @@
     "sanskrit": "प्रमाथीनि",
     "iast": "pramāthīni",
     "english": "turbulent, churning, stirring up",
-    "hindi": "मथने वाली, चंचल"
+    "hindi": "मथ डालने वाली"
    },
    {
     "sanskrit": "हरन्ति",
@@ -14057,8 +14057,8 @@
    "mama vartmānuvartante manuṣyāḥ pārtha sarvaśaḥ"
   ],
   "translation_besant_1922": "For if I mingled not ever in action unwearied, men all around would follow My path, O son of Prithâ.",
-  "meaning_english": "Krishna says that if he ever stopped acting, tirelessly, people everywhere would follow his example and stop too.",
-  "meaning_hindi": "क्योंकि हे पार्थ! अगर मैं कभी सावधान होकर कर्म न करूँ, तो लोग हर तरह से मेरे ही रास्ते पर चलेंगे।",
+  "meaning_english": "Krishna says that if he ever stopped his tireless work, people everywhere would follow his example and stop too.",
+  "meaning_hindi": "क्योंकि हे पार्थ! अगर मैं कभी आलस छोड़कर कर्म में न लगा रहूँ, तो लोग हर तरह से मेरे ही रास्ते पर चलेंगे।",
   "summary_english": "If the one people look up to stops working, everyone stops.",
   "summary_hindi": "अगर वह रुक जाए जिसे लोग बड़ा मानते हैं, तो सब रुक जाते हैं।",
   "words": [
@@ -14108,7 +14108,7 @@
     "sanskrit": "अतन्द्रितः",
     "iast": "atandritaḥ",
     "english": "unwearied, without slacking",
-    "hindi": "बिना थके, सावधान होकर"
+    "hindi": "बिना थके, आलस छोड़कर"
    },
    {
     "sanskrit": "मम",
@@ -15091,7 +15091,7 @@
   ],
   "translation_besant_1922": "Affection and aversion for the objects of sense abide in the senses; let none come under the dominion of these two; they are obstructors of the path.",
   "meaning_english": "Liking and disliking sit in each sense, towards its objects. Don't come under the power of these two: they are robbers lying in wait on your road.",
-  "meaning_hindi": "हर इंद्रिय में अपने विषय के प्रति राग और द्वेष छिपे रहते हैं। इन दोनों के वश में मत होओ; ये रास्ते में घात लगाए बैठे लुटेरे हैं।",
+  "meaning_hindi": "हर इंद्रिय में अपने विषय के प्रति राग और द्वेष जमे रहते हैं। इन दोनों के वश में मत होओ; ये रास्ते में घात लगाए बैठे लुटेरे हैं।",
   "summary_english": "Liking and disliking sit in the senses; don't let them rule you.",
   "summary_hindi": "पसंद और नापसंद इंद्रियों में बैठी हैं; उन्हें अपने ऊपर राज मत करने दो।",
   "words": [
@@ -16480,7 +16480,7 @@
    "tānyahaṃ veda sarvāṇi na tvaṃ vettha parantapa"
   ],
   "translation_besant_1922": "Many births have been left behind by Me and by thee, O Arjuna. I know them all, but thou knowest not thine, O Parantapa.",
-  "meaning_english": "Krishna answers that both he and Arjuna have passed through many births. He knows all of his, but Arjuna does not know his own.",
+  "meaning_english": "Krishna answers that both he and Arjuna have passed through many births. He knows them all, but Arjuna does not.",
   "meaning_hindi": "श्रीभगवान ने कहा: हे अर्जुन! मेरे और तुम्हारे बहुत से जन्म हो चुके हैं। मैं उन सबको जानता हूँ, पर हे परंतप! तुम नहीं जानते।",
   "summary_english": "We have both been born many times; I remember, you don't.",
   "summary_hindi": "हम दोनों के बहुत जन्म हो चुके; मुझे याद हैं, तुम्हें नहीं।",
@@ -16873,7 +16873,7 @@
   ],
   "translation_besant_1922": "He who thus knoweth My divine birth and action, in its essence, having abandoned the body, cometh not to birth again, but cometh unto Me, O Arjuna.",
   "meaning_english": "Krishna says that whoever truly understands his birth and his action as divine is not born again after leaving the body, but comes to him.",
-  "meaning_hindi": "हे अर्जुन! जो मेरे जन्म और कर्म को सचमुच दिव्य जान लेता है, वह शरीर छोड़ने के बाद फिर जन्म नहीं लेता, बल्कि मुझे पा लेता है।",
+  "meaning_hindi": "हे अर्जुन! जो मेरे दिव्य जन्म और कर्म को इस तरह सही-सही जान लेता है, वह शरीर छोड़ने के बाद फिर जन्म नहीं लेता, बल्कि मुझे पा लेता है।",
   "summary_english": "Who truly knows Krishna's birth and work is not born again.",
   "summary_hindi": "जो कृष्ण के जन्म और कर्म को सच में जान लेता है, वह फिर जन्म नहीं लेता।",
   "words": [
@@ -17081,7 +17081,7 @@
   ],
   "translation_besant_1922": "However men approach Me, even so do I welcome them, for the path men take from every side is Mine, O Pârtha.",
   "meaning_english": "Krishna says that in whatever way people come to him, he receives them in that same way. Everywhere, people are following his path.",
-  "meaning_hindi": "हे पार्थ! जो मुझे जिस तरह भजते हैं, मैं उन्हें उसी तरह अपनाता हूँ। सब मनुष्य हर तरह से मेरे ही मार्ग पर चलते हैं।",
+  "meaning_hindi": "हे पार्थ! जो जिस तरह मेरी शरण में आते हैं, मैं उन्हें उसी तरह अपनाता हूँ। सब मनुष्य हर तरह से मेरे ही मार्ग पर चलते हैं।",
   "summary_english": "However people approach Krishna, he meets them that way.",
   "summary_hindi": "लोग जिस तरह कृष्ण के पास आते हैं, कृष्ण उन्हें उसी तरह मिलते हैं।",
   "words": [
@@ -17107,7 +17107,7 @@
     "sanskrit": "प्रपद्यन्ते",
     "iast": "prapadyante",
     "english": "approach, turn to",
-    "hindi": "भजते हैं, मेरे पास आते हैं"
+    "hindi": "शरण में आते हैं, पास आते हैं"
    },
    {
     "sanskrit": "तान्",
@@ -17842,7 +17842,7 @@
   ],
   "translation_besant_1922": "He who seeth inaction in action, and action in inaction, he is wise among men, he is harmonious, even while performing all action.",
   "meaning_english": "Whoever sees inaction in action and action in inaction is wise among people, Krishna says. That person is steady in yoga, even while doing every kind of work.",
-  "meaning_hindi": "जो कर्म में अकर्म और अकर्म में कर्म देखता है, वही मनुष्यों में बुद्धिमान है। वह योगी है और सब कर्म करते हुए भी स्थिर है।",
+  "meaning_hindi": "जो कर्म में अकर्म और अकर्म में कर्म देखता है, वही मनुष्यों में बुद्धिमान है। वह सब कर्म करते हुए भी योग में स्थिर है।",
   "summary_english": "See inaction in action and action in inaction: that is wisdom.",
   "summary_hindi": "कर्म में अकर्म और अकर्म में कर्म देखना ही बुद्धिमानी है।",
   "words": [
@@ -18784,8 +18784,8 @@
    "prāṇāpānagatī ruddhvā prāṇāyāmaparāyaṇāḥ"
   ],
   "translation_besant_1922": "Yet others pour as sacrifice the outgoing breath in the incoming, and the incoming in the outgoing, restraining the flow of the outgoing and incoming breaths, solely absorbed in the control of breathing.",
-  "meaning_english": "Others, devoted to control of the breath, offer the outgoing breath into the incoming and the incoming into the outgoing, and then hold the flow of both.",
-  "meaning_hindi": "प्राणायाम में लगे कुछ लोग अपान में प्राण की और प्राण में अपान की आहुति देते हैं, और फिर दोनों की गति रोक देते हैं।",
+  "meaning_english": "Others, devoted to control of the breath, hold the flow of the outgoing and incoming breaths and offer each into the other.",
+  "meaning_hindi": "प्राणायाम में लगे कुछ लोग प्राण और अपान की गति रोककर अपान में प्राण की और प्राण में अपान की आहुति देते हैं।",
   "summary_english": "Some offer breath into breath, devoted to breath control.",
   "summary_hindi": "कुछ प्राणायाम में लगकर एक श्वास को दूसरी में अर्पित करते हैं।",
   "words": [
@@ -19046,7 +19046,7 @@
   ],
   "translation_besant_1922": "Many and various sacrifices are thus spread out before the Eternal. Know thou that all these are born of action, and thus knowing thou shalt be free.",
   "meaning_english": "Many kinds of sacrifice like these are spread out before Brahman, the Eternal. Know that all of them are born of action. Knowing this, you will be set free.",
-  "meaning_hindi": "इस तरह के बहुत से यज्ञ ब्रह्म, सनातन के सामने फैले हुए हैं। इन सबको कर्म से पैदा हुआ जानो। ऐसा जानकर तुम मुक्त हो जाओगे।",
+  "meaning_hindi": "इस तरह के बहुत से यज्ञ सनातन ब्रह्म के सामने फैले हुए हैं। इन सबको कर्म से पैदा हुआ जानो। ऐसा जानकर तुम मुक्त हो जाओगे।",
   "summary_english": "All these many sacrifices are action; know that, and be free.",
   "summary_hindi": "ये अनेक यज्ञ सब कर्म हैं; यह जानो और मुक्त हो जाओ।",
   "words": [
@@ -19919,9 +19919,9 @@
   ],
   "translation_besant_1922": "He who hath renounced actions by yoga, who hath cloven asunder doubt by wisdom, who is ruled by the Self, actions do not bind him, O Dhananjaya.",
   "meaning_english": "The person who has given up action through yoga, whose doubts are cut through by knowledge, and who is in possession of the Self, is not bound by actions, Arjuna.",
-  "meaning_hindi": "हे धनंजय! जिसने योग से कर्मों को अर्पित कर दिया है, जिसके संशय ज्ञान से कट गए हैं और जो आत्मा में स्थित है, उसे कर्म नहीं बाँधते।",
+  "meaning_hindi": "हे धनंजय! जिसने योग से कर्मों को अर्पित कर दिया है, जिसके संशय ज्ञान से कट गए हैं और जो अपने आप पर अधिकार रखता है, उसे कर्म नहीं बाँधते।",
   "summary_english": "Act with letting go, doubt cleared and self in hand: nothing binds.",
-  "summary_hindi": "अनासक्त होकर कर्म करो, संशय काटो, आत्मा में टिको: फिर कुछ नहीं बाँधता।",
+  "summary_hindi": "अनासक्त होकर कर्म करो, संशय काटो, अपने आप को साधो: फिर कुछ नहीं बाँधता।",
   "words": [
    {
     "sanskrit": "योगसंन्यस्तकर्माणम्",
@@ -19939,7 +19939,7 @@
     "sanskrit": "आत्मवन्तम्",
     "iast": "ātmavantam",
     "english": "self-possessed, in command of the Self",
-    "hindi": "आत्मवान, आत्मा में स्थित"
+    "hindi": "आत्मवान, अपने आप पर अधिकार रखने वाला"
    },
    {
     "sanskrit": "न",
@@ -20382,7 +20382,7 @@
   ],
   "translation_besant_1922": "Children, not sages, speak of the Sânkhya and the Yoga as different; he who is duly established in one obtaineth the fruits of both.",
   "meaning_english": "It is children, not the wise, who speak of Sankhya and Yoga as separate. Whoever is properly established in even one of them gains the fruit of both.",
-  "meaning_hindi": "सांख्य (ज्ञान) और योग को अलग-अलग बच्चे बताते हैं, ज्ञानी नहीं। जो इनमें से एक में भी ठीक से टिक जाता है, उसे दोनों का फल मिल जाता है।",
+  "meaning_hindi": "सांख्य (ज्ञान) और योग को अलग-अलग नासमझ लोग बताते हैं, ज्ञानी नहीं। जो इनमें से एक में भी ठीक से टिक जाता है, उसे दोनों का फल मिल जाता है।",
   "summary_english": "Only the naive call the path of knowledge and the path of action different.",
   "summary_hindi": "ज्ञान और कर्म के मार्ग को अलग केवल नासमझ कहते हैं।",
   "words": [
@@ -21386,9 +21386,9 @@
   ],
   "translation_besant_1922": "The Lord of the world produceth not the idea of agency, nor actions, nor the union together of action and its fruit; nature, however, manifesteth.",
   "meaning_english": "The Lord does not create the sense of being the doer, nor people's actions, nor the link between an action and its fruit. It is nature that is at work.",
-  "meaning_hindi": "परमेश्वर लोगों के लिए न कर्तापन बनाते हैं, न कर्म, न कर्म और फल का मेल। यह सब स्वभाव (प्रकृति) से होता है।",
+  "meaning_hindi": "प्रभु लोगों के लिए न कर्तापन बनाते हैं, न कर्म, न कर्म और फल का मेल। यह सब स्वभाव (प्रकृति) से होता है।",
   "summary_english": "The Lord makes neither doership nor action; nature does the work.",
-  "summary_hindi": "परमेश्वर न कर्तापन बनाते हैं, न कर्म; काम प्रकृति करती है।",
+  "summary_hindi": "प्रभु न कर्तापन बनाते हैं, न कर्म; काम प्रकृति करती है।",
   "words": [
    {
     "sanskrit": "न",
@@ -23641,8 +23641,8 @@
    "sādhuṣvapi ca pāpeṣu samabuddhirviśiṣyate"
   ],
   "translation_besant_1922": "He who regards impartially lovers, friends, and foes, strangers, neutrals, foreigners and relatives, also the righteous and unrighteous, he excelleth.",
-  "meaning_english": "The one who looks with an even mind on well-wishers, friends and enemies, the uninvolved and the go-betweens, the hostile and their own relatives, on good people and wrongdoers alike, stands above the rest.",
-  "meaning_hindi": "जो शुभचिंतक, मित्र, शत्रु, उदासीन, मध्यस्थ, द्वेषी, बंधु, सज्जन और पापी, सबको समान भाव से देखता है, वह सबसे श्रेष्ठ है।",
+  "meaning_english": "The one who looks with an even mind on well-wishers, friends and enemies, the uninvolved and the go-betweens, people they dislike and their own relatives, on good people and wrongdoers alike, stands above the rest.",
+  "meaning_hindi": "जो शुभचिंतक, मित्र, शत्रु, उदासीन, मध्यस्थ, अप्रिय व्यक्ति, बंधु, सज्जन और पापी, सबको समान भाव से देखता है, वह सबसे श्रेष्ठ है।",
   "summary_english": "The best stay even-minded toward friend, foe, stranger, saint and wrongdoer.",
   "summary_hindi": "सबसे श्रेष्ठ वह है जो मित्र, शत्रु, सज्जन और पापी को समान मन से देखे।",
   "words": [
@@ -23679,8 +23679,8 @@
    {
     "sanskrit": "द्वेष्य",
     "iast": "dveṣya",
-    "english": "the hateful, one who is disliked or hostile",
-    "hindi": "द्वेष के योग्य, विरोधी"
+    "english": "one who is disliked",
+    "hindi": "जिससे द्वेष हो, अप्रिय"
    },
    {
     "sanskrit": "बन्धुषु",
@@ -23743,7 +23743,7 @@
   ],
   "translation_besant_1922": "Let the Yogî constantly engage himself in yoga, remaining in a secret place by himself, with thought and self subdued, free from hope and greed.",
   "meaning_english": "The yogi should steadily practice, gathering the mind, staying in a quiet place by themselves, with mind and body held in check, free of cravings and of the urge to possess.",
-  "meaning_hindi": "योगी को अकेले, एकांत में रहकर, मन और शरीर को वश में रखकर, इच्छाओं और संग्रह की भावना से मुक्त होकर, मन को लगातार परमात्मा में लगाना चाहिए।",
+  "meaning_hindi": "योगी को अकेले, एकांत में रहकर, मन और शरीर को वश में रखकर, इच्छाओं और संग्रह की भावना से मुक्त होकर, मन को लगातार योग में लगाना चाहिए।",
   "summary_english": "To practice, go somewhere quiet, alone, wanting nothing and grabbing nothing.",
   "summary_hindi": "अभ्यास के लिए शांत जगह पर अकेले बैठो, कुछ चाहे बिना, कुछ पकड़े बिना।",
   "words": [
@@ -25826,8 +25826,8 @@
    "sukhaṃ vā yadi vā duḥkhaṃ sa yogī paramo mataḥ"
   ],
   "translation_besant_1922": "He who, through the likeness of the Self, O Arjuna, seeth equality in everything, whether pleasant or painful, he is considered a perfect Yogî.",
-  "meaning_english": "Whoever, measuring by their own self, sees the same everywhere, whether in pleasure or in pain, is thought to be the highest yogi.",
-  "meaning_hindi": "हे अर्जुन! जो अपने जैसा मानकर हर जगह, सुख में हो या दुख में, सबको समान देखता है, वह योगी सबसे श्रेष्ठ माना गया है।",
+  "meaning_english": "Whoever, measuring by their own self, sees everyone’s pleasure and pain everywhere as they see their own, is thought to be the highest yogi.",
+  "meaning_hindi": "हे अर्जुन! जो अपने जैसा मानकर हर जगह सबके सुख और दुख को अपने सुख-दुख के समान देखता है, वह योगी सबसे श्रेष्ठ माना गया है।",
   "summary_english": "Feel others' joy and pain as if they were your own.",
   "summary_hindi": "दूसरों के सुख-दुख को अपने सुख-दुख जैसा महसूस करो।",
   "words": [
@@ -29083,7 +29083,7 @@
   ],
   "translation_besant_1922": "Of these the wise, constantly harmonised, worshipping the One, is the best; I am supremely dear to the wise, and he is dear to Me.",
   "meaning_english": "Of these four, the wise one, always steady and devoted to the one alone, is the best; Krishna is very dear to the wise, and the wise one is dear to him.",
-  "meaning_hindi": "इनमें सदा मुझमें जुड़ा और केवल एक में भक्ति रखने वाला ज्ञानी सबसे श्रेष्ठ है। ज्ञानी को मैं बहुत प्रिय हूँ और वह मुझे बहुत प्रिय है।",
+  "meaning_hindi": "इनमें सदा मुझमें जुड़ा और केवल एक में भक्ति रखने वाला ज्ञानी सबसे श्रेष्ठ है। ज्ञानी को मैं बहुत प्रिय हूँ और वह मुझे प्रिय है।",
   "summary_english": "Of the four, the wise one, always steady and devoted to one, stands out.",
   "summary_hindi": "चारों में ज्ञानी, जो सदा स्थिर और एक में समर्पित है, सबसे श्रेष्ठ है।",
   "words": [
@@ -29190,15 +29190,15 @@
   ],
   "translation_besant_1922": "Noble are all these, but I hold the wise as verily Myself; he, Self united, is fixed on Me, the highest Path.",
   "meaning_english": "All four are noble, Krishna says, but he holds the wise one to be his very self; steady within, that person rests in Krishna as the highest goal.",
-  "meaning_hindi": "ये सभी उदार हैं, पर ज्ञानी को मैं अपना ही स्वरूप मानता हूँ, क्योंकि वह स्थिर मन से मुझे ही परम गति मानकर मुझमें टिका है।",
+  "meaning_hindi": "ये सभी श्रेष्ठ हैं, पर ज्ञानी को मैं अपना ही स्वरूप मानता हूँ, क्योंकि वह स्थिर मन से मुझे ही परम गति मानकर मुझमें टिका है।",
   "summary_english": "All four are noble, but the wise one is Krishna's own self.",
-  "summary_hindi": "चारों उदार हैं, पर ज्ञानी कृष्ण का अपना ही स्वरूप है।",
+  "summary_hindi": "चारों श्रेष्ठ हैं, पर ज्ञानी कृष्ण का अपना ही स्वरूप है।",
   "words": [
    {
     "sanskrit": "उदाराः",
     "iast": "udārāḥ",
     "english": "noble, generous, large-hearted",
-    "hindi": "उदार, बड़े दिल वाले"
+    "hindi": "श्रेष्ठ, महान"
    },
    {
     "sanskrit": "सर्वे",
@@ -29760,16 +29760,16 @@
    "devāndevayajo yānti madbhaktā yānti māmapi"
   ],
   "translation_besant_1922": "Finite indeed the fruit that belongeth to those who are of small intelligence. To the Shining Ones go the worshippers of the Shining Ones, but my devotees come unto Me.",
-  "meaning_english": "But the fruit that comes to people of small understanding is limited. Those who worship the gods go to the gods; those devoted to Krishna come to him.",
-  "meaning_hindi": "पर उन कम समझ वाले लोगों को मिलने वाला फल सीमित होता है। देवताओं को पूजने वाले देवताओं के पास जाते हैं, और मेरे भक्त मुझे पाते हैं।",
-  "summary_english": "What you aim at is what you reach: small aims, small and passing fruit.",
-  "summary_hindi": "जिस ओर लक्ष्य, वहीं पहुँच: छोटे लक्ष्य का फल छोटा और नश्वर।",
+  "meaning_english": "But the fruit that comes to people of small understanding does not last. Those who worship the gods go to the gods; those devoted to Krishna come to him.",
+  "meaning_hindi": "पर उन कम समझ वाले लोगों को मिलने वाला फल नाशवान होता है। देवताओं को पूजने वाले देवताओं के पास जाते हैं, और मेरे भक्त मुझे पाते हैं।",
+  "summary_english": "What you aim at is what you reach: passing aims, passing fruit.",
+  "summary_hindi": "जिस ओर लक्ष्य, वहीं पहुँच: नश्वर लक्ष्य का फल भी नश्वर।",
   "words": [
    {
     "sanskrit": "अन्तवत्",
     "iast": "antavat",
-    "english": "having an end, limited",
-    "hindi": "अंत वाला, सीमित"
+    "english": "having an end, not lasting",
+    "hindi": "अंत वाला, नाशवान"
    },
    {
     "sanskrit": "तु",
@@ -29868,7 +29868,7 @@
   ],
   "translation_besant_1922": "Those devoid of Reason think of Me, the unmanifest, as having manifestation, knowing not My supreme nature, imperishable, most excellent.",
   "meaning_english": "Krishna says those without understanding think of him, the unmanifest, as having come into a visible form, because they don't know his highest nature, unchanging and unsurpassed.",
-  "meaning_hindi": "मेरे अविनाशी और सर्वश्रेष्ठ परम स्वरूप को न जानने वाले नासमझ लोग मुझ अव्यक्त को साधारण देहधारी मान लेते हैं।",
+  "meaning_hindi": "मेरे अविनाशी और सर्वश्रेष्ठ परम स्वरूप को न जानने वाले नासमझ लोग मुझ अव्यक्त को व्यक्त रूप में आया हुआ मान लेते हैं।",
   "summary_english": "Those without understanding think the unmanifest Krishna is just a visible form.",
   "summary_hindi": "नासमझ लोग अव्यक्त कृष्ण को केवल एक दिखने वाला रूप मान लेते हैं।",
   "words": [
@@ -31353,7 +31353,7 @@
   ],
   "translation_besant_1922": "He who thinketh upon the Ancient, the Omniscient, the All-Ruler, minuter than the minute, the supporter of all, of form unimaginable, refulgent as the sun beyond the darkness,",
   "meaning_english": "The one who keeps in mind the Seer, the Ancient, the Ruler, finer than the finest atom, the support of all, whose form cannot be imagined, bright as the sun, beyond all darkness...",
-  "meaning_hindi": "जो सर्वज्ञ, सनातन, सबके शासक, सूक्ष्म से भी सूक्ष्म, सबके आधार, कल्पना से परे रूप वाले, सूर्य जैसे प्रकाशमान और अंधकार से परे परमात्मा को याद करता है,",
+  "meaning_hindi": "जो सर्वज्ञ, सनातन, सबके शासक, सूक्ष्म से भी सूक्ष्म, सबके आधार, कल्पना से परे रूप वाले, सूर्य जैसे प्रकाशमान और अंधकार से परे परम पुरुष को याद करता है,",
   "summary_english": "A portrait of the Supreme: ancient, all-knowing, tiny, sun-bright.",
   "summary_hindi": "परम का चित्र: प्राचीन, सब जानने वाला, अणु से सूक्ष्म, सूर्य जैसा उजला।",
   "words": [
@@ -35723,8 +35723,8 @@
    "na tu māmabhijānanti tattvenātaścyavanti te"
   ],
   "translation_besant_1922": "I am indeed the enjoyer of all sacrifices and also the Lord, but they know Me not in Essence, and hence they fall.",
-  "meaning_english": "Krishna says he alone is the enjoyer and lord of all sacrifices. But those who don't know him as he truly is fall back.",
-  "meaning_hindi": "मैं ही सब यज्ञों का भोक्ता और स्वामी हूँ। पर जो मुझे सचमुच नहीं जानते, वे नीचे गिर जाते हैं।",
+  "meaning_english": "Krishna says he alone is the enjoyer and lord of all sacrifices. But those who worship other gods do not know him as he truly is, and so they fall back.",
+  "meaning_hindi": "मैं ही सब यज्ञों का भोक्ता और स्वामी हूँ। पर वे मुझे सचमुच नहीं जानते, इसलिए नीचे गिर जाते हैं।",
   "summary_english": "Krishna receives every offering, but those who don't know this fall back.",
   "summary_hindi": "हर यज्ञ कृष्ण तक पहुँचता है, पर जो यह नहीं जानते वे नीचे लौट आते हैं।",
   "words": [
@@ -36223,7 +36223,7 @@
   ],
   "translation_besant_1922": "The same am I to all beings; there is none hateful to Me nor dear. They verily who worship Me with devotion, they are in Me, and I also in them.",
   "meaning_english": "Krishna says he is the same towards all beings: no one is hateful to him and no one is his favorite. But those who worship him with devotion are in him, and he is in them.",
-  "meaning_hindi": "मैं सब प्राणियों के प्रति समान हूँ; न कोई मेरा शत्रु है, न कोई प्रिय। पर जो भक्ति से मुझे भजते हैं, वे मुझमें हैं और मैं उनमें।",
+  "meaning_hindi": "मैं सब प्राणियों के प्रति समान हूँ; न मुझे किसी से द्वेष है, न कोई मेरा प्रिय है। पर जो भक्ति से मुझे भजते हैं, वे मुझमें हैं और मैं उनमें।",
   "summary_english": "Krishna favors no one, yet those who love him live in him.",
   "summary_hindi": "कृष्ण किसी का पक्ष नहीं लेते, फिर भी प्रेम करने वाले उनमें रहते हैं।",
   "words": [
@@ -36568,7 +36568,7 @@
   ],
   "translation_besant_1922": "They who take refuge with Me, O Partha, though of the womb of sin, women, Vaishyas, even Shûdras, they also tread the highest path.",
   "meaning_english": "Those who take refuge in Krishna, he tells Arjuna, even those of \"sinful birth\", women, vaishyas and shudras, they too reach the highest goal.",
-  "meaning_hindi": "हे पार्थ! जो मेरी शरण लेते हैं, चाहे वे \"पाप योनि\" के माने गए हों, स्त्रियाँ हों, वैश्य हों या शूद्र, वे भी परम गति पाते हैं।",
+  "meaning_hindi": "हे पार्थ! जो मेरी शरण लेते हैं, चाहे वे \"पाप योनि\" के हों, स्त्रियाँ हों, वैश्य हों या शूद्र, वे भी परम गति पाते हैं।",
   "summary_english": "Anyone who takes refuge in Krishna reaches the highest goal, whatever their birth.",
   "summary_hindi": "जो भी कृष्ण की शरण लेता है, जन्म चाहे जो हो, वह परम लक्ष्य पाता है।",
   "words": [
@@ -36618,7 +36618,7 @@
     "sanskrit": "पापयोनयः",
     "iast": "pāpa-yonayaḥ",
     "english": "of sinful birth, born in a low station",
-    "hindi": "नीच माने गए जन्म वाले"
+    "hindi": "पाप योनि वाले"
    },
    {
     "sanskrit": "स्त्रियः",
@@ -36800,9 +36800,9 @@
   ],
   "translation_besant_1922": "On Me fix thy mind, be devoted to Me; sacrifice to Me; prostrate thyself before Me; harmonised thus in the Self, thou shalt come unto Me, having Me as thy supreme goal.",
   "meaning_english": "Krishna tells Arjuna: set your mind on me, be devoted to me, offer to me, bow to me. Joined to me like this, with me as your highest goal, you will come to me.",
-  "meaning_hindi": "मुझमें मन लगाओ, मेरे भक्त बनो, मुझे अर्पण करो, मुझे प्रणाम करो। इस तरह अपने को मुझसे जोड़कर, मुझे ही परम लक्ष्य मानकर तुम मुझे ही पाओगे।",
+  "meaning_hindi": "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो, मुझे प्रणाम करो। इस तरह अपने को मुझसे जोड़कर, मुझे ही परम लक्ष्य मानकर तुम मुझे ही पाओगे।",
   "summary_english": "Fix your mind on Krishna, love him, offer, bow: you will reach him.",
-  "summary_hindi": "मन कृष्ण में लगाओ, प्रेम करो, अर्पण करो, प्रणाम करो: तुम उन्हें पाओगे।",
+  "summary_hindi": "मन कृष्ण में लगाओ, प्रेम करो, पूजा करो, प्रणाम करो: तुम उन्हें पाओगे।",
   "words": [
    {
     "sanskrit": "मन्मनाः",
@@ -36826,7 +36826,7 @@
     "sanskrit": "मद्याजी",
     "iast": "mad-yājī",
     "english": "offering to me, worshipping me",
-    "hindi": "मुझे अर्पण करने वाला"
+    "hindi": "मेरी पूजा करने वाला"
    },
    {
     "sanskrit": "माम्",
@@ -37424,7 +37424,7 @@
   ],
   "translation_besant_1922": "The seven great Rishis, the ancient Four, and also the Manus, were born of My nature, and mind; of them this race was generated.",
   "meaning_english": "Krishna says the seven great sages of old, the four, and the Manus came from his nature, born of his mind, and from them came the creatures of this world.",
-  "meaning_hindi": "पुराने सात महर्षि, उनसे पहले के चार (सनकादि) और मनु, मेरे ही भाव से, मेरे मन से पैदा हुए, जिनसे संसार के ये सब प्राणी हुए।",
+  "meaning_hindi": "सात महर्षि, उनसे पहले के चार (सनकादि) और मनु, मेरे ही भाव से, मेरे मन से पैदा हुए, जिनसे संसार के ये सब प्राणी हुए।",
   "summary_english": "The first sages and the Manus were born from Krishna's mind.",
   "summary_hindi": "पहले ऋषि और मनु कृष्ण के मन से पैदा हुए।",
   "words": [
@@ -37525,7 +37525,7 @@
   ],
   "translation_besant_1922": "He who knows in essence that sovereignty and yoga of Mine, he is harmonised by unfaltering yoga; there is no doubt thereof.",
   "meaning_english": "Krishna says that whoever truly knows this glory (vibhuti) and power (yoga) of his is joined to him by a yoga that does not waver. Of this there is no doubt.",
-  "meaning_hindi": "जो मेरी इस विभूति (महिमा) और योग (शक्ति) को सचमुच जानता है, वह अटल भक्ति-योग से जुड़ जाता है। इसमें कोई संशय नहीं।",
+  "meaning_hindi": "जो मेरी इस विभूति (महिमा) और योग (शक्ति) को सचमुच जानता है, वह अटल योग से जुड़ जाता है। इसमें कोई संशय नहीं।",
   "summary_english": "Truly knowing Krishna's glory and power makes one unshakable.",
   "summary_hindi": "कृष्ण की महिमा और शक्ति को सच में जानने वाला अडिग हो जाता है।",
   "words": [
@@ -38529,7 +38529,7 @@
   ],
   "translation_besant_1922": "How may I know thee, O Yogi, by constant meditation? In what, in what aspects art Thou to be thought of by me, O blessed Lord?",
   "meaning_english": "Arjuna asks Krishna, the master of yoga, how he may come to know him by thinking of him always, and in which particular things he should think of him.",
-  "meaning_hindi": "हे योगेश्वर! मैं सदा आपका चिंतन करते हुए आपको कैसे जानूँ? हे भगवन्! किन-किन भावों में मैं आपका चिंतन करूँ?",
+  "meaning_hindi": "हे योगेश्वर! मैं सदा आपका चिंतन करते हुए आपको कैसे जानूँ? हे भगवन्! किन-किन रूपों में मैं आपका चिंतन करूँ?",
   "summary_english": "How should I think of you, and in what things?",
   "summary_hindi": "अर्जुन पूछते हैं: मैं आपका चिंतन कैसे और किन चीज़ों में करूँ?",
   "words": [
@@ -38597,7 +38597,7 @@
     "sanskrit": "भावेषु",
     "iast": "bhāveṣu",
     "english": "things, forms, states",
-    "hindi": "भावों में, रूपों में"
+    "hindi": "रूपों में"
    },
    {
     "sanskrit": "चिन्त्यः",
@@ -42497,7 +42497,7 @@
   ],
   "translation_besant_1922": "Within Thy Form, O God, the Gods I see, All grades of beings with distinctive marks; Brahma, the Lord, upon His lotus-throne, The Rishis all, and Serpents, the Divine.",
   "meaning_english": "Arjuna says: O God, in your body I see all the gods and every kind of being in crowds; Brahma the creator, seated on his lotus, all the sages, and the divine serpents.",
-  "meaning_hindi": "अर्जुन ने कहा: हे देव! मैं आपके शरीर में सब देवताओं और प्राणियों के समूहों को देख रहा हूँ; कमल पर बैठे ब्रह्मा, सब ऋषि और दिव्य सर्प भी।",
+  "meaning_hindi": "अर्जुन ने कहा: हे देव! मैं आपके शरीर में सब देवताओं और तरह-तरह के प्राणियों के समूहों को देख रहा हूँ; कमल पर बैठे प्रभु ब्रह्मा, सब ऋषि और दिव्य सर्प भी।",
   "summary_english": "In your body I see all the gods, Brahmā, the sages and the serpents.",
   "summary_hindi": "आपके शरीर में मैं सब देवता, ब्रह्मा, ऋषि और दिव्य सर्प देखता हूँ।",
   "words": [
@@ -42558,7 +42558,7 @@
    {
     "sanskrit": "ईशम्",
     "iast": "īśam",
-    "english": "the lord (or Īśa, Shiva: see below)",
+    "english": "the lord (Brahmā)",
     "hindi": "स्वामी"
    },
    {
@@ -43969,7 +43969,7 @@
   ],
   "translation_besant_1922": "Into Thy gaping mouths they hurrying rush, Tremendous-toothed and terrible to see; Some caught within the gaps between Thy teeth Are seen, their heads to powder crushed and ground.",
   "meaning_english": "...are rushing into your mouths, terrible with tusks and fearful to see. Some are seen caught between the teeth, their heads crushed to powder.",
-  "meaning_hindi": "तेज़ी से आपके भयानक दाढ़ों वाले, डरावने मुखों में घुस रहे हैं। कुछ के सिर चूर-चूर होकर दाँतों के बीच फँसे दिख रहे हैं।",
+  "meaning_hindi": "तेज़ी से आपके भयानक दाढ़ों वाले, डरावने मुखों में घुस रहे हैं। कुछ दाँतों के बीच फँसे दिख रहे हैं, जिनके सिर चूर-चूर हो गए हैं।",
   "summary_english": "They rush into your terrible mouths; some are crushed between the teeth.",
   "summary_hindi": "वे आपके भयानक मुखों में दौड़ते हैं; कुछ दाँतों के बीच कुचले जाते हैं।",
   "words": [
@@ -45226,8 +45226,8 @@
    "ananta deveśa jagannivāsa tvamakṣaraṃ sadasattatparaṃ yat"
   ],
   "translation_besant_1922": "How should they otherwise, O loftiest Self! First Cause! Brahmâ Himself less great than Thou. Infinite, God of Gods, home of all worlds, Unperishing, Sat, Asat, That supreme!",
-  "meaning_english": "And why should they not bow to you, great one, greater even than Brahma, the first creator? Infinite, lord of gods, home of the world: you are the imperishable, being and non-being, and That, the supreme, beyond them both.",
-  "meaning_hindi": "हे महात्मन्! वे आपको प्रणाम क्यों न करें, आप तो आदि-रचयिता ब्रह्मा से भी बड़े हैं। हे अनंत! हे देवेश! हे जगन्निवास! आप ही अक्षर हैं, सत् और असत् हैं, और उनसे परे जो परम है, वह भी आप ही हैं।",
+  "meaning_english": "And why should they not bow to you, great one, the first creator, greater even than Brahma? Infinite, lord of gods, home of the world: you are the imperishable, being and non-being, and That, the supreme, beyond them both.",
+  "meaning_hindi": "हे महात्मन्! वे आपको प्रणाम क्यों न करें, आप तो आदि-रचयिता हैं, ब्रह्मा से भी बड़े। हे अनंत! हे देवेश! हे जगन्निवास! आप ही अक्षर हैं, सत् और असत् हैं, और उनसे परे जो परम है, वह भी आप ही हैं।",
   "summary_english": "Why wouldn't they bow? You are the first cause, beyond being and non-being.",
   "summary_hindi": "वे प्रणाम क्यों न करें? आप पहले कारण हैं, सत् और असत् से भी परे।",
   "words": [
@@ -48090,7 +48090,7 @@
   ],
   "translation_besant_1922": "The difficulty of those whose minds are set on the Unmanifested is greater; for the path of the Unmanifested is hard for the embodied to reach.",
   "meaning_english": "The struggle is greater for those whose minds are set on the unmanifest, because a goal without form is hard for embodied beings to reach.",
-  "meaning_hindi": "पर जिनका मन अव्यक्त में लगा है, उनका परिश्रम अधिक है, क्योंकि देहधारियों के लिए निराकार लक्ष्य तक पहुँचना कठिन है।",
+  "meaning_hindi": "पर जिनका मन अव्यक्त में लगा है, उनका कष्ट अधिक है, क्योंकि देहधारियों के लिए निराकार लक्ष्य तक पहुँचना कठिन है।",
   "summary_english": "The formless path is harder for people who live in bodies.",
   "summary_hindi": "निराकार का रास्ता देह में रहने वालों के लिए कठिन है।",
   "words": [
@@ -48098,7 +48098,7 @@
     "sanskrit": "क्लेशः",
     "iast": "kleśaḥ",
     "english": "trouble, strain, struggle",
-    "hindi": "कष्ट, परिश्रम"
+    "hindi": "कष्ट, कठिनाई"
    },
    {
     "sanskrit": "अधिकतरः",
@@ -49034,7 +49034,7 @@
   ],
   "translation_besant_1922": "He from whom the world doth not shrink away, who doth not shrink away from the world, freed from the anxieties of joy, anger, and fear, he is dear to me.",
   "meaning_english": "One from whom the world does not shrink, and who does not shrink from the world; who is free of the agitation of elation, resentment and fear: that one too is dear to me.",
-  "meaning_hindi": "जिससे संसार नहीं घबराता और जो संसार से नहीं घबराता, जो हर्ष, ईर्ष्या, भय और उद्वेग से मुक्त है, वह भी मुझे प्रिय है।",
+  "meaning_hindi": "जिससे संसार नहीं घबराता और जो संसार से नहीं घबराता, जो हर्ष, क्रोध, भय और उद्वेग से मुक्त है, वह भी मुझे प्रिय है।",
   "summary_english": "No one is afraid of them, and nothing in the world rattles them.",
   "summary_hindi": "न कोई उससे घबराता है, न वह संसार से घबराता है।",
   "words": [
@@ -49152,15 +49152,15 @@
    "sarvārambhaparityāgī yo madbhaktaḥ sa me priyaḥ"
   ],
   "translation_besant_1922": "He who wants nothing, is pure, expert, passionless, untroubled, renouncing every undertaking, he, My devotee, is dear to Me.",
-  "meaning_english": "One who depends on nothing, who is clean and capable, impartial and untroubled, and who has given up every undertaking started for selfish ends: that devotee of mine is dear to me.",
-  "meaning_hindi": "जो किसी पर निर्भर नहीं, शुद्ध और कुशल है, निष्पक्ष और चिंता-रहित है, और जिसने अपने स्वार्थ के लिए शुरू किए सब कामों को छोड़ दिया है, वह मेरा भक्त मुझे प्रिय है।",
+  "meaning_english": "One who wants nothing, who is clean and capable, impartial and untroubled, and who has given up every undertaking started for selfish ends: that devotee of mine is dear to me.",
+  "meaning_hindi": "जो कोई अपेक्षा नहीं रखता, शुद्ध और कुशल है, निष्पक्ष और चिंता-रहित है, और जिसने (अपने स्वार्थ के लिए) शुरू किए सब कामों को छोड़ दिया है, वह मेरा भक्त मुझे प्रिय है।",
   "summary_english": "Wanting nothing, clean, capable, impartial, untroubled, free of selfish ventures.",
   "summary_hindi": "किसी चीज़ की चाह नहीं; शुद्ध, कुशल, निष्पक्ष, चिंता-रहित, स्वार्थी कामों से मुक्त।",
   "words": [
    {
     "sanskrit": "अनपेक्षः",
     "iast": "anapekṣaḥ",
-    "english": "expecting nothing, not dependent",
+    "english": "wanting nothing, expecting nothing",
     "hindi": "कोई अपेक्षा न रखने वाला"
    },
    {
@@ -52443,7 +52443,7 @@
   ],
   "translation_besant_1922": "When he perceiveth the diversified existence of beings as rooted in One, and spreading forth from it, then he reacheth the Eternal",
   "meaning_english": "When a person sees the separate existence of beings as resting in the One, and their spreading out as coming from it alone, then they reach Brahman.",
-  "meaning_hindi": "जब मनुष्य प्राणियों के अलग-अलग भाव को एक परमात्मा में स्थित और उसी से फैला हुआ देखता है, तब वह ब्रह्म को पा लेता है।",
+  "meaning_hindi": "जब मनुष्य प्राणियों के अलग-अलग भाव को एक ही में स्थित और उसी से फैला हुआ देखता है, तब वह ब्रह्म को पा लेता है।",
   "summary_english": "When you see the many rooted in the One, you reach Brahman.",
   "summary_hindi": "जब तुम अनेक को एक में टिका देखते हो, तब ब्रह्म को पाते हो।",
   "words": [
@@ -53504,9 +53504,9 @@
   ],
   "translation_besant_1922": "Motion, the passion nature, know thou, is the source of attachment and thirst for life, O Kaunteya, that bindeth the dweller in the body by the attachment to action.",
   "meaning_english": "Know that rajas is passion, bound up with thirst and attachment. It binds the embodied self, O son of Kunti, through attachment to action.",
-  "meaning_hindi": "हे कौन्तेय! रजोगुण को राग रूप, तृष्णा और आसक्ति से पैदा हुआ जानो। यह देहधारी को कर्म की आसक्ति से बाँधता है।",
-  "summary_english": "Restless energy comes from craving and ties us to doing.",
-  "summary_hindi": "बेचैन ऊर्जा चाह से आती है और हमें करने से बाँधती है।",
+  "meaning_hindi": "हे कौन्तेय! रजोगुण को राग रूप, तृष्णा और आसक्ति को पैदा करने वाला जानो। यह देहधारी को कर्म की आसक्ति से बाँधता है।",
+  "summary_english": "Restless energy stirs up craving and ties us to doing.",
+  "summary_hindi": "बेचैन ऊर्जा चाह जगाती है और हमें करने से बाँधती है।",
   "words": [
    {
     "sanskrit": "रजः",
@@ -53529,7 +53529,7 @@
    {
     "sanskrit": "तृष्णासङ्गसमुद्भवम्",
     "iast": "tṛṣṇā-saṅga-samudbhavam",
-    "english": "the source of thirst and attachment (or: arising from them)",
+    "english": "the source of thirst and attachment",
     "hindi": "तृष्णा और आसक्ति का स्रोत"
    },
    {
@@ -54549,7 +54549,7 @@
   ],
   "translation_besant_1922": "They rise upwards who are settled in Harmony; the Active dwell in the mid-most place; the Inert go downwards, enveloped in the vilest qualities.",
   "meaning_english": "Those who are settled in sattva go upward. Those in rajas stay in the middle. Those in tamas, living in the ways of the lowest quality, go downward.",
-  "meaning_hindi": "सत्त्व में स्थित लोग ऊपर जाते हैं, रज में स्थित बीच में रहते हैं, और सबसे नीचे गुण तम की वृत्ति में रहने वाले नीचे जाते हैं।",
+  "meaning_hindi": "सत्त्व में स्थित लोग ऊपर जाते हैं, रज में स्थित बीच में रहते हैं, और सबसे निचले गुण तम की वृत्ति में रहने वाले नीचे जाते हैं।",
   "summary_english": "Clarity rises, restlessness stays in the middle, dullness sinks.",
   "summary_hindi": "सत्त्व ऊपर उठाता है, रज बीच में रखता है, तम नीचे ले जाता है।",
   "words": [
@@ -54593,7 +54593,7 @@
     "sanskrit": "जघन्यगुणवृत्तिस्थाः",
     "iast": "jaghanya-guṇa-vṛtti-sthāḥ",
     "english": "those who live in the ways of the lowest quality",
-    "hindi": "सबसे नीचे गुण की वृत्ति में रहने वाले"
+    "hindi": "सबसे निचले गुण की वृत्ति में रहने वाले"
    },
    {
     "sanskrit": "अधः",
@@ -55208,7 +55208,7 @@
   ],
   "translation_besant_1922": "The same in honour and ignominy, the same to friend and foe, abandoning all undertakings—he is said to have crossed over the qualities.",
   "meaning_english": "The same in honor and dishonor, the same to the side of friend and of foe, giving up all undertakings started for oneself: such a person is said to have gone beyond the qualities.",
-  "meaning_hindi": "जो मान और अपमान में समान है, मित्र और शत्रु के पक्ष में समान है, और जिसने अपने लिए शुरू किए सब काम छोड़ दिए हैं, वह गुणों से ऊपर उठा हुआ कहलाता है।",
+  "meaning_hindi": "जो मान और अपमान में समान है, मित्र और शत्रु के पक्ष में समान है, और जिसने (अपने लिए) शुरू किए सब काम छोड़ दिए हैं, वह गुणों से ऊपर उठा हुआ कहलाता है।",
   "summary_english": "The same in honor and insult, to friend and foe, letting go of self-driven projects.",
   "summary_hindi": "मान-अपमान और मित्र-शत्रु में समान, स्वार्थ के कामों से मुक्त।",
   "words": [
@@ -59549,8 +59549,8 @@
    "kāmaḥ krodhastathā lobhastasmādetattrayaṃ tyajet"
   ],
   "translation_besant_1922": "Triple is the gate of this hell, destructive of the self—lust, wrath, and greed; therefore let man renounce these three.",
-  "meaning_english": "Threefold is the gate of this hell, which destroys the self: desire, anger and greed. So a person should give up these three.",
-  "meaning_hindi": "काम, क्रोध और लोभ, ये तीन नरक के दरवाज़े हैं, जो आत्मा का नाश करते हैं। इसलिए इन तीनों को छोड़ देना चाहिए।",
+  "meaning_english": "Threefold is this gate of hell, which destroys the self: desire, anger and greed. So a person should give up these three.",
+  "meaning_hindi": "काम, क्रोध और लोभ, ये नरक के तीन दरवाज़े हैं, जो आत्मा का नाश करते हैं। इसलिए इन तीनों को छोड़ देना चाहिए।",
   "summary_english": "Desire, anger and greed: three gates to ruin. Give them up.",
   "summary_hindi": "काम, क्रोध और लोभ: नाश के तीन दरवाज़े। इन्हें छोड़ो।",
   "words": [
@@ -60649,7 +60649,7 @@
   ],
   "translation_besant_1922": "The foods that augment vitality, energy, vigour, health, joy and cheerfulness, delicious, bland, substantial and agreeable, are dear to the pure.",
   "meaning_english": "Krishna says the foods dear to the sattvic (pure) are those that increase life, vitality, strength, health, happiness and cheerfulness: foods that are tasty, smooth, nourishing and pleasing to the heart.",
-  "meaning_hindi": "आयु, बल, शक्ति, स्वास्थ्य, सुख और प्रसन्नता बढ़ाने वाले, रसीले, चिकने, पौष्टिक और मन को अच्छे लगने वाले भोजन सात्त्विक लोगों को प्रिय होते हैं।",
+  "meaning_hindi": "आयु, सत्त्व (भीतर की शक्ति), बल, स्वास्थ्य, सुख और प्रसन्नता बढ़ाने वाले, रसीले, चिकने, पौष्टिक और मन को अच्छे लगने वाले भोजन सात्त्विक लोगों को प्रिय होते हैं।",
   "summary_english": "Clear minds like food that builds life, strength and cheer.",
   "summary_hindi": "साफ़ मन वाले वह भोजन पसंद करते हैं जो जीवन, बल और प्रसन्नता बढ़ाए।",
   "words": [
@@ -60657,7 +60657,7 @@
     "sanskrit": "आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः",
     "iast": "āyuḥ-sattva-bala-ārogya-sukha-prīti-vivardhanāḥ",
     "english": "that increase life, vitality, strength, health, happiness and cheerfulness",
-    "hindi": "आयु, शक्ति, बल, स्वास्थ्य, सुख और प्रसन्नता बढ़ाने वाले"
+    "hindi": "आयु, सत्त्व (भीतर की शक्ति), बल, स्वास्थ्य, सुख और प्रसन्नता बढ़ाने वाले"
    },
    {
     "sanskrit": "रस्याः",
@@ -61135,15 +61135,15 @@
   ],
   "translation_besant_1922": "Worship given to the Gods, to the twice-born, to the teachers and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity of the body.",
   "meaning_english": "Krishna says honoring the gods, the twice-born, teachers and the wise; cleanliness; straightforwardness; continence; and not harming are called the austerity (tapas) of the body.",
-  "meaning_hindi": "देवताओं, ब्राह्मणों, गुरुओं और ज्ञानियों का सम्मान, पवित्रता, सरलता, ब्रह्मचर्य और अहिंसा, यह शरीर का तप कहलाता है।",
+  "meaning_hindi": "देवताओं, ब्राह्मणों, गुरुओं और ज्ञानियों का पूजन, पवित्रता, सरलता, ब्रह्मचर्य और अहिंसा, यह शरीर का तप कहलाता है।",
   "summary_english": "Discipline of the body: respect, cleanliness, honesty, restraint, harmlessness.",
-  "summary_hindi": "शरीर का तप: सम्मान, स्वच्छता, सरलता, संयम और अहिंसा।",
+  "summary_hindi": "शरीर का तप: पूजन, स्वच्छता, सरलता, संयम और अहिंसा।",
   "words": [
    {
     "sanskrit": "देवद्विजगुरुप्राज्ञपूजनम्",
     "iast": "deva-dvija-guru-prājña-pūjanam",
     "english": "honoring the gods, the twice-born, teachers and the wise",
-    "hindi": "देवता, द्विज, गुरु और ज्ञानी का आदर"
+    "hindi": "देवता, द्विज, गुरु और ज्ञानी का पूजन"
    },
    {
     "sanskrit": "शौचम्",
@@ -62981,10 +62981,10 @@
    "yajño dānaṃ tapaścaiva pāvanāni manīṣiṇām"
   ],
   "translation_besant_1922": "Acts of sacrifice, gift and austerity should not be relinquished, but should be performed; sacrifice, gift and also austerity are the purifiers of the intelligent.",
-  "meaning_english": "Acts of sacrifice, giving and self-discipline should not be given up; they should be done. Sacrifice, giving and self-discipline purify even the wise.",
-  "meaning_hindi": "यज्ञ, दान और तप के कर्म छोड़ने नहीं चाहिए; इन्हें करना ही चाहिए। यज्ञ, दान और तप ज्ञानियों को भी पवित्र करते हैं।",
-  "summary_english": "Keep sacrifice, giving and self-discipline: they make even the wise clean.",
-  "summary_hindi": "यज्ञ, दान और तप मत छोड़ो: ये ज्ञानियों को भी पवित्र करते हैं।",
+  "meaning_english": "Acts of sacrifice, giving and self-discipline should not be given up; they should be done. Sacrifice, giving and self-discipline purify the wise.",
+  "meaning_hindi": "यज्ञ, दान और तप के कर्म छोड़ने नहीं चाहिए; इन्हें करना ही चाहिए। यज्ञ, दान और तप ज्ञानियों को पवित्र करते हैं।",
+  "summary_english": "Keep sacrifice, giving and self-discipline: they make the wise clean.",
+  "summary_hindi": "यज्ञ, दान और तप मत छोड़ो: ये ज्ञानियों को पवित्र करते हैं।",
   "words": [
    {
     "sanskrit": "यज्ञदानतपः",
@@ -63067,8 +63067,8 @@
    {
     "sanskrit": "मनीषिणाम्",
     "iast": "manīṣiṇām",
-    "english": "of the wise, even for the thoughtful",
-    "hindi": "ज्ञानियों के भी"
+    "english": "of the wise, the thoughtful",
+    "hindi": "ज्ञानियों के"
    }
   ],
   "url": "https://readgita.com/chapter-18/verse-5",
@@ -64943,9 +64943,9 @@
   ],
   "translation_besant_1922": "But that action that is done by one longing for desires, or again with egoism, or with much effort, that is declared to be passionate.",
   "meaning_english": "Action done by someone chasing what they desire, or with ego, and with great strain, is called rajasic: restless action.",
-  "meaning_hindi": "जो कर्म कामना पूरी करने के लिए, या अहंकार से, और बहुत खिंचाव के साथ किया जाता है, वह राजसिक कहलाता है।",
+  "meaning_hindi": "जो कर्म कामना पूरी करने के लिए, या अहंकार से, और बहुत परिश्रम के साथ किया जाता है, वह राजसिक कहलाता है।",
   "summary_english": "Restless action: driven by desire or ego, done with great strain.",
-  "summary_hindi": "राजसिक कर्म: कामना या अहंकार से, बहुत खिंचाव के साथ किया गया।",
+  "summary_hindi": "राजसिक कर्म: कामना या अहंकार से, बहुत परिश्रम के साथ किया गया।",
   "words": [
    {
     "sanskrit": "यत्",
@@ -64999,7 +64999,7 @@
     "sanskrit": "बहुलायासम्",
     "iast": "bahulāyāsam",
     "english": "with great strain",
-    "hindi": "बहुत खिंचाव के साथ"
+    "hindi": "बहुत परिश्रम के साथ"
    },
    {
     "sanskrit": "तत्",
@@ -67164,7 +67164,7 @@
   ],
   "translation_besant_1922": "Better is one's own duty though destitute of merits than the well-executed duty of another. He who doeth the duty laid down by his own nature incurreth not sin.",
   "meaning_english": "Your own duty, even done imperfectly, is better than another's duty done well. One who does the work set by their own nature incurs no fault.",
-  "meaning_hindi": "अच्छी तरह निभाए गए दूसरे के धर्म से, कमियों वाला भी अपना धर्म अच्छा है। अपने स्वभाव से तय कर्म करने वाला पाप नहीं करता।",
+  "meaning_hindi": "अच्छी तरह निभाए गए दूसरे के धर्म से, कमियों वाला भी अपना धर्म अच्छा है। अपने स्वभाव से तय कर्म करने वाले को पाप नहीं लगता।",
   "summary_english": "Better your own path done imperfectly than someone else's done well.",
   "summary_hindi": "दूसरे का धर्म अच्छी तरह निभाने से अपना धर्म कमियों के साथ भी बेहतर है।",
   "words": [
@@ -68642,7 +68642,7 @@
   ],
   "translation_besant_1922": "Thus hath wisdom, more secret than secrecy itself, been declared unto thee by Me; having reflected on it fully, then act thou as thou listest.",
   "meaning_english": "So I have told you this wisdom, more secret than any secret. Reflect on it fully, then do as you choose.",
-  "meaning_hindi": "इस तरह मैंने तुम्हें यह ज्ञान बताया, जो सब रहस्यों से भी अधिक रहस्य है। इस पर पूरा विचार करो, फिर जैसा चाहो वैसा करो।",
+  "meaning_hindi": "इस तरह मैंने तुम्हें यह ज्ञान बताया, जो गुप्त से भी अधिक गुप्त है। इस पर पूरा विचार करो, फिर जैसा चाहो वैसा करो।",
   "summary_english": "You have heard it all: now think it over fully, then choose.",
   "summary_hindi": "तुमने सब सुन लिया: अब पूरा विचार करो, फिर चुनो।",
   "words": [
@@ -68748,8 +68748,8 @@
    "iṣṭo’si me dṛḍhamiti tato vakṣyāmi te hitam"
   ],
   "translation_besant_1922": "Listen thou again to My supreme word, most secret of all; beloved art thou of Me, and steadfast of heart, therefore will I speak for thy benefit.",
-  "meaning_english": "Listen once more to my highest word, the most secret of all. You are dear to me and steadfast of heart, so I will tell you what is for your good.",
-  "meaning_hindi": "सबसे गुप्त, मेरा परम वचन फिर से सुनो। तुम मुझे बहुत प्रिय हो और दृढ़ मन वाले हो, इसलिए मैं तुम्हारे हित की बात कहूँगा।",
+  "meaning_english": "Listen once more to my highest word, the most secret of all. You are deeply dear to me, so I will tell you what is for your good.",
+  "meaning_hindi": "सबसे गुप्त, मेरा परम वचन फिर से सुनो। तुम मुझे बहुत प्रिय हो, इसलिए मैं तुम्हारे हित की बात कहूँगा।",
   "summary_english": "Because you are dear to me, hear my last and most secret word.",
   "summary_hindi": "तुम मुझे प्रिय हो, इसलिए मेरा अंतिम और सबसे गुप्त वचन सुनो।",
   "words": [
@@ -68862,7 +68862,7 @@
   ],
   "translation_besant_1922": "Merge thy mind in Me, be my devotee, sacrifice to Me, prostrate thyself before Me, thou shalt come even to Me. I pledge thee My troth; thou art dear to Me.",
   "meaning_english": "Fix your mind on me, be devoted to me, make your offerings to me, bow to me. You will come to me: I promise you truly, for you are dear to me.",
-  "meaning_hindi": "मुझमें मन लगाओ, मेरे भक्त बनो, मुझे अर्पण करो, मुझे प्रणाम करो। तुम मुझे ही पाओगे; मैं तुमसे सच्चा वादा करता हूँ, क्योंकि तुम मुझे प्रिय हो।",
+  "meaning_hindi": "मुझमें मन लगाओ, मेरे भक्त बनो, मेरी पूजा करो, मुझे प्रणाम करो। तुम मुझे ही पाओगे; मैं तुमसे सच्चा वादा करता हूँ, क्योंकि तुम मुझे प्रिय हो।",
   "summary_english": "Mind on me, love me, honor me: you will come to me, I promise.",
   "summary_hindi": "मुझमें मन लगाओ, मेरे भक्त बनो, मुझे प्रणाम करो: तुम मुझे पाओगे, यह मेरा वादा है।",
   "words": [
@@ -68888,7 +68888,7 @@
     "sanskrit": "मद्याजी",
     "iast": "mad-yājī",
     "english": "making offerings to me",
-    "hindi": "मुझे अर्पण करने वाले"
+    "hindi": "मेरी पूजा करने वाले"
    },
    {
     "sanskrit": "माम्",
@@ -69522,7 +69522,7 @@
   ],
   "translation_besant_1922": "The man also who, full of faith, merely heareth it unreviling, even he, freed from evil, obtaineth the radiant worlds of the righteous.",
   "meaning_english": "And even someone who only hears it, with trust and without scorn, is freed too, and reaches the bright worlds of those whose deeds are good.",
-  "meaning_hindi": "और जो केवल श्रद्धा से और दोष निकाले बिना इसे सुनेगा, वह भी मुक्त होकर पुण्य करने वालों के शुभ लोकों को पाएगा।",
+  "meaning_hindi": "और जो श्रद्धा से और दोष निकाले बिना इसे केवल सुन भी लेगा, वह भी मुक्त होकर पुण्य करने वालों के शुभ लोकों को पाएगा।",
   "summary_english": "Even hearing it with trust, without scorn, sets a person free of wrong.",
   "summary_hindi": "श्रद्धा से, बिना निंदा के, बस सुनना भी व्यक्ति को मुक्त करता है।",
   "words": [
@@ -69724,7 +69724,7 @@
   ],
   "translation_besant_1922": "Destroyed is my delusion. I have gained knowledge through Thy grace, O Immutable one. I am firm, my doubts have fled away. I will do according to Thy word.",
   "meaning_english": "Arjuna says: My confusion is gone. By your grace, Achyuta, I have gained knowledge and come back to myself. I stand firm, my doubts are gone. I will do as you say.",
-  "meaning_hindi": "अर्जुन ने कहा: हे अच्युत! आपकी कृपा से मेरा मोह नष्ट हो गया और मुझे स्मृति (होश) मिल गई। मैं स्थिर हूँ, मेरे संशय दूर हो गए। मैं आपकी आज्ञा का पालन करूँगा।",
+  "meaning_hindi": "अर्जुन ने कहा: हे अच्युत! आपकी कृपा से मेरा मोह नष्ट हो गया और मुझे स्मृति वापस मिल गई। मैं स्थिर हूँ, मेरे संशय दूर हो गए। मैं आपकी आज्ञा का पालन करूँगा।",
   "summary_english": "Arjuna: my confusion is gone, my doubts are cleared; I will do as you say.",
   "summary_hindi": "अर्जुन: मेरा मोह गया, संशय दूर हुए; मैं आपकी बात मानूँगा।",
   "words": [

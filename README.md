@@ -35,7 +35,8 @@ configs:
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25177259.svg)](https://doi.org/10.5281/zenodo.25177259)
 
 Every verse of the Bhagavad Gita in Sanskrit (Devanagari), IAST transliteration, Annie Besant's 1922 English
-translation, a plain-English meaning, a Hindi meaning, a one-line summary in both languages and a word-by-word
+translation, a plain-English meaning, a modern meaning in simple Hindi (based on Besant and checked verse by verse
+against the original Sanskrit), a one-line summary in both languages and a word-by-word
 gloss (9,008 words). Clean JSON, JSON Lines and CSV, ready for apps, search, study tools and language work.
 
 This is the text behind **[readgita.com](https://readgita.com)**, where every verse has its own page with commentary, recordings
@@ -101,7 +102,8 @@ and a reading mode. If you build something with this data, please link to the ve
 | `speaker_note` | when the speaker needs a word of explanation |
 | `sanskrit`, `iast` | the verse's half-lines in Devanagari and in IAST, letter for letter (words joined as written) |
 | `translation_besant_1922` | Annie Besant, *The Bhagavad-Gita*, 4th edition, 1922 |
-| `meaning_english`, `meaning_hindi` | the verse's meaning in plain modern English and in Hindi, checked against Besant |
+| `meaning_english` | the verse's meaning in plain modern English, based on Besant's 1922 translation |
+| `meaning_hindi` | a modern meaning in simple Hindi, based on Besant's 1922 English and checked verse by verse against the original Sanskrit |
 | `summary_english`, `summary_hindi` | the verse in one line |
 | `words` | each word: `sanskrit`, `iast`, `english` and `hindi` gloss |
 | `url`, `url_hindi` | the verse's page on readgita.com, in English and in Hindi |
@@ -134,7 +136,9 @@ and a reading mode. If you build something with this data, please link to the ve
 - **Sanskrit and Besant's English:** Annie Besant, *The Bhagavad-Gita*, 4th edition (1922), as transcribed on
   Wikisource, with its printing errors corrected. Besant's own spelling is kept (Kuntî, Pându). Public domain.
 - **IAST:** made letter for letter from the Devanagari.
-- **Meanings, summaries and word glosses:** written for readgita.com and checked against Besant's translation.
+- **Meanings, summaries and word glosses:** written for readgita.com from Besant's translation. In version 1.1.0 the
+  Hindi meanings were checked verse by verse against the Sanskrit. Where the Sanskrit can be read in more than one way,
+  both meanings keep Besant's reading, except in 2.5 and 18.64; those verses are listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## License and credit
 
@@ -144,4 +148,4 @@ and a reading mode. If you build something with this data, please link to the ve
 
 Details in [LICENSE.md](LICENSE.md). To cite it, use the DOI [10.5281/zenodo.25177259](https://doi.org/10.5281/zenodo.25177259) or [CITATION.cff](CITATION.cff).
 
-Version 1.0.0, 2026-12-13. Corrections are welcome as issues.
+Version 1.1.0, 2026-12-31. Corrections are welcome as issues.
